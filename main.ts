@@ -22,6 +22,8 @@ import { join } from "node:path";
 const ENTRY =
   "Dad's banana bread tastes like home if you pull it three minutes early, while the crack on top still glistens and smells of warm butter; he eats the end slice standing up, 'to check for poison.'";
 
+// Guard the one-line gate locally so a stray edit cannot ship a
+// line over the 200-character cap or split it across lines.
 function render(entry: string): string {
   if (entry.includes("\n")) throw new Error("entry must be a single line");
   if (entry.length < 1 || entry.length > 200) {
