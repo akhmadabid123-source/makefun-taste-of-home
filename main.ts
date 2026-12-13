@@ -10,6 +10,11 @@
 // minutes early, judged by the glistening crack and warm-butter
 // smell, and Dad eating the end slice standing up 'to check for
 // poison' is the family turn, landing last.
+// Revision pass (13 Dec): re-read against the five criteria and
+// kept the entry verbatim — the trick stays sensory and doable
+// (three minutes early, glistening crack), the smile stays inside
+// the cooking (the standing end slice), and the line still reads
+// as one utterance at the table rather than a pitch.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";

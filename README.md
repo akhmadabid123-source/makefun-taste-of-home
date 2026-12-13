@@ -6,6 +6,8 @@
 
 Prints the entry line — "Dad's banana bread tastes like home if you pull it three minutes early, while the crack on top still glistens and smells of warm butter; he eats the end slice standing up, 'to check for poison.'" — and writes it to entry.txt in the output directory.
 
+The one trick: pull the loaf three minutes early, while the crack on top still glistens — that is the whole recipe secret, and the end slice eaten standing up is the family ritual that makes it home.
+
 ## Run it
 
 ```sh
